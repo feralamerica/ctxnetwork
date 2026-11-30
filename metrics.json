@@ -1,32 +1,32 @@
 {
  "sites": {
   "allyvia": {
-   "posts": 180,
+   "posts": 181,
    "byline": "Mark Ginsberg",
    "xref": {}
   },
   "cognitura": {
-   "posts": 157,
+   "posts": 158,
    "byline": "Mark Ginsberg",
    "xref": {}
   },
   "justorium": {
-   "posts": 146,
+   "posts": 148,
    "byline": "Mark Ginsberg",
    "xref": {}
   },
   "paxpoint": {
-   "posts": 171,
+   "posts": 172,
    "byline": "Mark Ginsberg",
    "xref": {}
   },
   "culturavia": {
-   "posts": 86,
+   "posts": 87,
    "byline": "Mark Ginsberg",
    "xref": {}
   },
   "innovascope": {
-   "posts": 48,
+   "posts": 50,
    "byline": "Mark Ginsberg",
    "xref": {}
   },
@@ -36,20 +36,20 @@
    "xref": {}
   },
   "compassionpulse": {
-   "posts": 50,
+   "posts": 54,
    "byline": "Mark Ginsberg",
    "xref": {}
   },
   "factsignal": {
-   "posts": 257,
+   "posts": 261,
    "byline": "Mark Ginsberg",
    "xref": {}
   }
  },
- "total_posts": 1127,
+ "total_posts": 1143,
  "unique_bylines": [
   "Mark Ginsberg"
  ],
  "site_count": 9,
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }
